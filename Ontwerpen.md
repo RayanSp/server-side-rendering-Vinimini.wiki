@@ -2,6 +2,8 @@
 
 Omdat ik mobile first wil werken, ben ik begonnen met een mobile schets. Ik had een simpel ontwerp in mijn hoofd die ik heb geschetst. 
 
+<img src="https://user-images.githubusercontent.com/112861069/225876559-a5e223a7-10c0-4f2f-bdf3-8fa6cd23f479.jpeg" width="500" height="auto">
+
 ![Foto 17-03-2023 11 09 16](https://user-images.githubusercontent.com/112861069/225876559-a5e223a7-10c0-4f2f-bdf3-8fa6cd23f479.jpeg)
 
 
