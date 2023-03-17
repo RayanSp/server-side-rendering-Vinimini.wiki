@@ -1,3 +1,5 @@
+## User-story
+
 In de analyse-fase ben ik gaan kijken wat er moet gebeuren voor deze opdracht. 
 Om te beginnen heb ik een user-story gekozen, voor mij was dit user story #23.
 
@@ -9,3 +11,7 @@ Als groep zijn we begonnen met handige informatie bij elkaar te verzamelen over 
 
 
 Ik denk dat dit een goede user story is om te werken aan Node en het implementeren van API's, gezien ik hier nog wel wat moeite mee heb. 
+
+
+## Debriefing
+Gezien ik bij de zelfde opdrachtgever ben gebleven was een debriefing niet nodig. 
