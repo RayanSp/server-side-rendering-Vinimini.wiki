@@ -6,6 +6,12 @@ Verder is ook te zien dat ik een `if else statement` gebruik. Dit heb ik gedaan 
 
 <img width="800" alt="Schermafbeelding 2023-03-17 om 10 36 20" src="https://user-images.githubusercontent.com/112861069/225866543-99b8a77a-e752-4741-a5a1-59876a58ec28.png">
 
+
+## Index.js
+Hieronder zie je hoe ik de link leg tussen de API van vinimini en mijn website. Hierdoor kon ik alle API's implementeren die ik wilde gebruiken. 
+<img width="373" alt="Schermafbeelding 2023-03-17 om 10 49 44" src="https://user-images.githubusercontent.com/112861069/225869659-f6057035-1674-47ba-925f-3ca6af1fbd2b.png">
+
+
 ## Navbar
 
 Vervolgens heb ik een navbar gebouwd in de style van vinimini om de website wat levender te maken. Hier liep ik niet echt tegen obstakels aan.
